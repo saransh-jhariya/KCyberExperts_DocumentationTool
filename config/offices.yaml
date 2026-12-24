@@ -1,0 +1,32 @@
+# Forensic Documentation Tool — Office Presets
+# Developed by Saransh Jhariya
+#
+# Each office preset stores department, city, agency line, and legal section wording.
+# IMPORTANT: Never reuse CGST wording for Income Tax cases.
+# Generation is blocked for any preset whose legal_section_wording is empty.
+
+offices:
+  - key: cgst_nashik
+    label: CGST Nashik
+    department: CGST
+    city: Nashik
+    template_dir: cgst
+    agency_line: Anti-evasion, HQRS, CGST Commissioner, Nashik
+    legal_section_wording: u/s 67 (2) of the CGST Act, 2017
+
+  - key: income_tax_jbp
+    label: Income Tax JBP
+    department: Income Tax
+    city: Jabalpur
+    template_dir: income_tax
+    agency_line: ""
+    legal_section_wording: ""
+
+  - key: cgst_jbp
+    label: CGST JBP
+    department: CGST
+    city: Jabalpur
+    template_dir: cgst
+    agency_line: ""
+    legal_section_wording: ""
+

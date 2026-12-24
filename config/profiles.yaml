@@ -1,0 +1,26 @@
+# Forensic Documentation Tool — Company, Examiner & Officer Profiles
+# Developed by Saransh Jhariya
+#
+# Seed examiners from PRD. Add investigating officers through the dashboard Profile Manager.
+
+company:
+  name: KCyber Experts Pvt. Ltd.
+  full_name: KCyber Experts Private Limited
+  city: Nagpur
+  developer: Saransh Jhariya
+
+examiners:
+  - name: Saransh Jhariya
+    salutation: Mr.
+    designation: Cyber Forensic Analyst
+    company: KCyber Experts Pvt. Ltd.
+    company_full: KCyber Experts Private Limited
+
+  - name: Pranjal Panchawate
+    salutation: Mr.
+    designation: Cyber Forensic Analyst
+    company: KCyber Experts Pvt. Ltd.
+    company_full: KCyber Experts Private Limited
+
+officers: []
+

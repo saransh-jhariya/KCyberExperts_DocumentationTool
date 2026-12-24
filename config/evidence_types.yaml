@@ -1,0 +1,133 @@
+# Forensic Documentation Tool — Evidence Types
+# Developed by Saransh Jhariya
+#
+# Groups:
+#   accounting -> Tally, SAP, Busy (items 4-6)
+#   storage    -> HDD, SSD, SD card / Pen drive (items 12-14)
+#   digital    -> Cloud Data, Mail Takeout, PetPooja
+#   device     -> Phones, laptops, desktop
+#   other      -> Free text specified by analyst
+
+evidence_types:
+  - id: cloud_data
+    label: Cloud Data
+    group: digital
+    default_description: Cloud Data
+    identifier_label: Account / URL
+    part_a_source_category: cloud
+
+  - id: mail_takeout
+    label: Mail Takeout
+    group: digital
+    default_description: "Email, Make: Google Takeout"
+    identifier_label: Gmail id
+    part_a_source_category: cloud
+
+  - id: petpooja
+    label: PetPooja
+    group: digital
+    default_description: Folder
+    identifier_label: Folder Name
+    part_a_source_category: other
+
+  - id: tally
+    label: Tally
+    group: accounting
+    default_description: Folder
+    identifier_label: Folder Name
+    part_a_source_category: computer
+
+  - id: sap
+    label: SAP
+    group: accounting
+    default_description: Folder
+    identifier_label: Folder Name
+    part_a_source_category: server
+
+  - id: busy
+    label: Busy
+    group: accounting
+    default_description: Folder
+    identifier_label: Folder Name
+    part_a_source_category: computer
+
+  - id: android_phone
+    label: Android phone
+    group: device
+    default_description: Mobile Phone
+    identifier_label: Serial No./IMEI
+    part_a_source_category: mobile
+
+  - id: iphone
+    label: iPhone
+    group: device
+    default_description: Mobile Phone
+    identifier_label: Serial No./IMEI
+    part_a_source_category: mobile
+
+  - id: laptop
+    label: Laptop
+    group: device
+    default_description: Laptop
+    identifier_label: Serial No.
+    part_a_source_category: computer
+
+  - id: macbook
+    label: MacBook
+    group: device
+    default_description: MacBook
+    identifier_label: Serial No.
+    part_a_source_category: computer
+
+  - id: desktop
+    label: Desktop
+    group: device
+    default_description: Desktop Computer
+    identifier_label: Serial No.
+    part_a_source_category: computer
+
+  - id: hdd
+    label: HDD
+    group: storage
+    default_description: Hard Disk Drive (HDD)
+    identifier_label: Serial No.
+    part_a_source_category: computer
+
+  - id: ssd
+    label: SSD
+    group: storage
+    default_description: Solid State Drive (SSD)
+    identifier_label: Serial No.
+    part_a_source_category: computer
+
+  - id: sd_pendrive
+    label: SD card / Pen drive
+    group: storage
+    default_description: Flash Drive
+    identifier_label: Serial No.
+    part_a_source_category: flash_drive
+
+  - id: other
+    label: Other
+    group: other
+    default_description: ""
+    identifier_label: Identifier
+    part_a_source_category: other
+
+size_units:
+  - KB
+  - MB
+  - GB
+  - TB
+
+default_imaging_tool: "Exterro® FTK® Imager"
+
+default_actions_taken:
+  - "Forensic Imaging & Backup"
+  - "Data Acquisition"
+  - "Data Extraction"
+  - "Email Backup"
+  - "Cloud Acquisition"
+  - "Forensic Previewing"
+  - "Other"
+
